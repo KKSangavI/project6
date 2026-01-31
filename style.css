@@ -1,0 +1,46 @@
+body{
+    background-color: black;
+    color: white;
+}
+.main{
+    background-color: rgb(2, 2, 101);
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 50px;
+    -webkit-text-stroke:1px rgb(21, 16, 8) ;
+}
+.main_sub{
+    background-color: rgb(176, 128, 224);
+    font-family: sans-serif;
+    border-left:5px solid red ;
+    border-radius:10px ;
+}
+.song1{
+    font-family: 'Courier New', Courier, monospace;
+    color: chartreuse;
+}
+audio{
+    width: 80%;
+    box-shadow:3px 5px 10px rgb(251, 214, 3) ;
+    border-radius: 50px;
+}
+.main2{
+    background-color: rgb(233, 152, 30);
+    border-radius: 50px;
+    border-left: 5px solid red;
+}
+.heading{
+    background-color:rgb(107, 199, 8) ;
+}
+.imges{
+    box-shadow:1px 2px 20px gold ;
+}
+.vio{
+
+     box-shadow:1px 2px 20px rgb(134, 227, 4) ;
+}
+.con{
+     border-left: 5px solid red;
+}
